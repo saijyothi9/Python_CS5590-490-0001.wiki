@@ -13,9 +13,9 @@ In this program, I took the number from the user and find the reminder of that u
 
 **Below are screenshots for the program and outputs:**
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/even_r_odd_even.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/even_r_odd_odd.JPG]]
 
 **b.Take length and breadth of a rectangle from user and print perimeter of the same.**
 
@@ -23,9 +23,11 @@ In this program, I took the length and width of the rectangle from the user and 
 
 **Below are screenshots for the program and outputs:**
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/rect_perimeter1.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/rect_perimeter2.JPG]]
+
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/rect_perimeter3.JPG]]
 
 **c.This is a number guess exercise. First pick a random digit via program i.e 0,1,2,3,4,5,6,7,8,9**
 
@@ -35,9 +37,9 @@ In this program I imported the random function, and assign numbers ranges 1 to 1
 
 **Below are screenshots for the program and outputs:**
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/random_num_guess1.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment1/Documentation/Screenshots/random_num_guess2.JPG]]
 
 
 
