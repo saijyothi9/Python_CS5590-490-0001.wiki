@@ -27,9 +27,9 @@ In this program, I took the length and width of the rectangle from the user and 
 
 [[]]
 
-**c.This is a number guess exercise. First pick a random digit via program i.e 0,1,2,3,4,5,6,7,8,9
+**c.This is a number guess exercise. First pick a random digit via program i.e 0,1,2,3,4,5,6,7,8,9**
 
-Ask the user to guess the digit randomly picked by your program. Then print whether the number guess by the user is perfect or below the random number or above the random number. Also your program should explain the rules of this number guess game to the user.**
+Ask the user to guess the digit randomly picked by your program. Then print whether the number guess by the user is perfect or below the random number or above the random number. Also your program should explain the rules of this number guess game to the user.
 
 In this program I imported the random function, and assign numbers ranges 1 to 100 to nums and applied random function on that range of numbers. Then system choose on random number in between 1 to 100 and assign that random number to one variable named random. and asked the user to guess the system randomly selected number. If the user guessed number is greater than the system's guess then a message like Guessed number is greater than required etc. And finally in this program I just printed the system random selected number.
 
