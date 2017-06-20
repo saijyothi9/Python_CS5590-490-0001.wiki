@@ -5,16 +5,8 @@
 ## Name:SAIJYOTHI GUDIBANDI
 ## CLASS ID:6
 
-*Task1:Write a python program that print the first letter of your name with star. You have to use the instructions in the class. For this you should use nested loop to implement. 
-
-The expected output should be something like this:*
- ****                                                                  
-*                                                                      
-*                                                                     
- ***                                                                  
-    *          
-    * 
-**** 
+*Task1:Write a python program that print the first letter of your name with star. You have to use the instructions in the class. For this you should use nested loop to implement. *
+ 
 In my program I just prnted 'R' and 'S' by using nested loops concet.
 
 *Screenshots for the program with outputs:*
