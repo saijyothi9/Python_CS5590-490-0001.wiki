@@ -32,4 +32,4 @@ _Screenshots for program execution and output:_
 
 [[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment3/Documentation/Screenshots/tictac_game1.JPG]]
 
-[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment3/Documentation/Screenshots/2.JPG
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment3/Documentation/Screenshots/2.JPG]]
