@@ -17,6 +17,8 @@ _Screenshots for program execution and output:_
 
 **Sort the list by last element of tuple in increasing order. **
 
+Here I took the 1st elements in the tuple list separately and 2nd element of the tuple separately. By using zip, I merged the two list as list of tuples and perform sort operation based on the last element in the tuple and finally print the sorted list of tuples as output.
+
 _Screenshots for program execution and output:_
 
 [[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment3/Documentation/Screenshots/sort1.JPG]]
