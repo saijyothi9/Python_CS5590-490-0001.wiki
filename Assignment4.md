@@ -4,7 +4,7 @@
 
 **b.	Write a function to replace dictionary values with their sum. Use a list which contains three dictionaries. For example [{},{},{}]. Then sum the values of the dictionaries if they are integer.**
 
-[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment4/Documnetation/Screenshots/list%20of%20directories1.JPG]]
+[[https://github.com/saijyothi9/Python_CS5590-490-0001/blob/master/Assignments/Assignment4/Documnetation/Screenshots/listofdicts.JPG]]
 
 **c.	Write a Python program to get a comma separated sequence of words then the output should be sorted in comma separated manner.**
 **Ex:**
